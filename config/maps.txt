@@ -23,6 +23,8 @@ map deltastation
 endmap
 
 map icebox
+	# FALLOUT EDIT - icebox is the boot map until we have our own
+	default
 	votable
 	webmap_url https://webmap.affectedarc07.co.uk/maps/tgstation/icebox/
 endmap
